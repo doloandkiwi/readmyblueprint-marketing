@@ -29,7 +29,7 @@
  "headline": "Best AI construction takeoff software in 2026, for wall trades",
  "description": "Best AI construction takeoff software in 2026 for drywall, framing, insulation and CMU: what each tool does, how you start, honest limits. First plan set free, no card.",
  "datePublished": "2026-09-25",
- "dateModified": "2026-11-20",
+ "dateModified": "2026-12-02",
  "url": "https://www.readmyblueprint.com/ai-takeoff-software.html",
  "image": "https://www.readmyblueprint.com/og-image.png",
  "author": {
@@ -328,7 +328,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);}
   <span class="eyebrow">● AI takeoff</span>
   <h1>Best AI construction takeoff software in 2026, for drywall, framing and CMU</h1>
   <p class="lede"><strong>Short answer:</strong> the best AI construction takeoff software depends on your trade. For wall trades (drywall, metal and wood framing, insulation, CMU), ReadMyBlueprint reads your PDF and returns studs, track, sheets, insulation and CMU block by wall type, each number traced to its wall. Counts come back within 24 hours, usually the same day, checked counts follow within 24 hours, and your first plan set is free, no card needed, no demo to book. For area and object detection across many trades, Togal.AI and Kreo are the other tools in the comparison below.</p>
-  <p class="updated-line" style="font-size:13px;opacity:.7;margin:10px 0 0;">By <a href="/about.html">The ReadMyBlueprint Team</a> · Updated November 20, 2026</p>
+  <p class="updated-line" style="font-size:13px;opacity:.7;margin:10px 0 0;">By <a href="/about.html">The ReadMyBlueprint Team</a> · Updated December 2, 2026</p>
   <div class="hero-ctas" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;"><a href="/start-v2.html" class="btn btn-primary btn-lg">Try your first plan set free</a><a href="/tour" class="btn btn-ghost btn-lg">Take the 2-minute tour</a></div>
 </div>
 
@@ -375,6 +375,32 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);}
     <div class="note"><strong>How to pick, in four questions.</strong> Does it work on a plan set of yours before you pay? Does it group counts by wall type or give only total linear feet? Does it say which numbers it is unsure of? Can you start without a demo? ReadMyBlueprint starts with a free first plan set (no card, no demo). On its pricing page, Togal.AI sends "Try Now" to a demo booking, and Kreo lists a 7-day free trial (both read Nov 20, 2026). <a href="/free-takeoff-software-no-demo-no-card.html">Full free-and-demo table</a>.</div>
     <div class="note"><strong>What we won't claim:</strong> we haven't run side-by-side accuracy tests against these tools, so we don't say our counts are "more accurate." What we can show is how our numbers are produced, including a <a href="/blog-real-test-freeport-square.html" style="text-decoration:underline;">real end-to-end test on a 21-page plan set</a>, with the parts that didn't fully resolve.</div>
     <p style="margin-top:18px;">More detail: <a href="/compare-togal.html" style="text-decoration:underline;">ReadMyBlueprint vs. Togal.AI</a> · <a href="/compare-kreo-bobyard.html" style="text-decoration:underline;">vs. Kreo &amp; Bobyard</a> · <a href="/etakeoff-alternative.html" style="text-decoration:underline;">eTakeoff alternative</a> · <a href="/online-takeoff-software.html" style="text-decoration:underline;">online takeoff software</a> · <a href="/confidence-labels.html" style="text-decoration:underline;">how the confidence labels work</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Release notes</span>
+      <h2>What changed in November 2026</h2>
+      <p>New since the late October notes below, from our app release log (Nov 2 to Dec 1).</p>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-card good"><h3>Shipped</h3><ul>
+<li><strong>Metric plan sets (Nov 27 and Nov 29).</strong> Scale labels such as "Skala 1:100" and "1 : 100 @ A1" are now read as metric ratios, and metric partition-type detail sections (for example "OVERALL THICKNESS: 102MM") are read as wall types. On Indonesian-captioned sets only the wall plans are counted; structural, roof, MEP and detail sheets are set aside.</li>
+<li><strong>Scale-bar strips no longer override the plan scale (Nov 28).</strong> Some title blocks print bars for many standard scales in one block. That block is now ignored, so the floor plan's own scale caption wins. A sheet with only that strip is treated as having no scale; we never guess one.</li>
+<li><strong>Small residential sets keep their floor plans (Nov 26).</strong> Sets numbered A001 to A0nn with no A100-series sheets were having their plans set aside as general notes. When a set has no A1xx sheet, the A0xx sheets are now measured as the plans.</li>
+<li><strong>Untagged walls are measured (Dec 1).</strong> On floor-plan sheets where walls are drawn only as pairs of lines with no wall-type tags, those walls are now measured, typed by thickness and marked "Check" so you confirm them.</li>
+<li><strong>New board on existing framing (Nov 30).</strong> A wall type that adds new gypsum board to existing studs no longer adds new framing. That framing is set aside with a "Not counted" note.</li>
+<li><strong>No bare zero results (Dec 1).</strong> If auto-detect finds 0 LF, the result now names the plan sheets that had no readable scale and tells you what to hand-measure.</li>
+<li><strong>Large plan sets (Nov 30).</strong> Memory use during upload, page rendering and auto-detect was cut after a 44 MB, 23-page 36x24 in set stopped the server. If a render still runs out of memory you get a clear error and we are emailed.</li>
+<li><strong>Tell us what to count, and whether it matched (Nov 2 and Nov 3).</strong> Optional questions at upload (wall height, new vs existing, exclusions, notes) go to the team with your plans. The full takeoff panel has "Matched" and "Something's off" buttons with an optional note.</li></ul></div>
+      <div class="fit-card"><h3>Still not solved</h3><ul>
+<li><strong>Sheets with no readable scale are not measured.</strong> They are named in the result, and you hand-measure them with the trace tool.</li>
+<li><strong>Untagged walls are typed by thickness only.</strong> They carry a "Check" warning. Confirm the wall type before you price them.</li>
+<li><strong>Metric sets still need review.</strong> On a metric office set we tested, interior partitions still came out higher than the hand count, and base-building facade walls are listed separately as needing confirmation.</li>
+<li><strong>Scanned plans have no drawing lines to measure.</strong> They are counted separately, usually the same day and always within 24 hours, and we have no published accuracy test on them.</li></ul></div>
+    </div>
   </div>
 </section>
 
