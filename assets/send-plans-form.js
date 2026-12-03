@@ -31,6 +31,17 @@
         return;
       }
       fd.set("source", source);
+      // 12/03: files over the 40 MB server limit used to upload for minutes, then fail. Catch them before uploading.
+      var pre = fd.get("file");
+      if (pre && pre.size > 40 * 1024 * 1024 && !link) {
+        track("plan_request_too_big", { source: source, file_mb: Math.round(pre.size / 1048576) });
+        msg.className = "sp-msg err";
+        msg.textContent = "That PDF is " + Math.round(pre.size / 1048576) + " MB, more than this form can take (40 MB). Paste a Google Drive, Dropbox or WeTransfer link in the link box instead, or email the PDF to support@readmyblueprint.com. Big plan sets are counted too.";
+        var lk = form.querySelector('[name="link"]');
+        if (lk) { lk.focus(); lk.style.outline = "3px solid #b5541f"; }
+        return;
+      }
+      if (pre && pre.size > 40 * 1024 * 1024 && link) fd.delete("file");  // link given: send the link, skip the oversized file
       btn.disabled = true; btn.textContent = "Sending…"; msg.textContent = ""; msg.className = "sp-msg";
       var f = fd.get("file");
       var big = !!(f && f.size > 8 * 1024 * 1024);
