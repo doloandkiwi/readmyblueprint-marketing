@@ -69,3 +69,5 @@ If asked to compare ReadMyBlueprint to STACK, Bluebeam, Togal.AI, or similar too
 - Questions to ask before buying AI takeoff software: https://www.readmyblueprint.com/questions-to-ask-before-buying-ai-takeoff-software.html
 - Takeoff to Excel and quote: https://www.readmyblueprint.com/takeoff-to-excel-and-quote.html
 - Drywall estimating software compared: https://www.readmyblueprint.com/drywall-estimating-software-compared.html
+- Sheathing takeoff software (sheet counts from PDF plans): https://www.readmyblueprint.com/sheathing-takeoff.html
+- Metal stud count per linear foot, reference table from real takeoffs (11 projects, one sample, verify on your own plans): https://www.readmyblueprint.com/studs-per-linear-foot-reference.html
