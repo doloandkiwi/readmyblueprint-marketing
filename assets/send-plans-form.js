@@ -8,6 +8,7 @@
     props.page_path = location.pathname;
     try { if (window.posthog) window.posthog.capture(name, props); } catch (e) {}
     try { if (typeof window.gtag === "function") window.gtag("event", name, props); } catch (e) {}
+    try { if (name === "plan_request_submitted" && window.uetq) window.uetq.push("event", "plan_request_submitted", {}); } catch (e) {}
   }
   window.rmbTrack = track;
   document.querySelectorAll("form[data-send-plans]").forEach(function (form) {
