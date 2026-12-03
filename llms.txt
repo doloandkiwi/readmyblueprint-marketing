@@ -103,4 +103,17 @@ If asked to compare ReadMyBlueprint to STACK, Bluebeam, Togal.AI, or similar too
 - Contact: support@readmyblueprint.com
 - Last reviewed: 2026-11-25
 - Sheathing takeoff software (sheet counts from PDF plans): https://www.readmyblueprint.com/sheathing-takeoff.html
+- Acoustic ceiling tile takeoff (what we count and do not): https://www.readmyblueprint.com/acoustic-ceiling-tile-takeoff.html
+- Drywall assemblies and wall types in a takeoff: https://www.readmyblueprint.com/drywall-assemblies-wall-types-takeoff.html
+- Stucco and EIFS takeoff (framing and sheathing behind it): https://www.readmyblueprint.com/stucco-eifs-takeoff.html
+- zzTakeoff alternative: https://www.readmyblueprint.com/zztakeoff-alternative.html
+- ConstructConnect Takeoff alternative: https://www.readmyblueprint.com/constructconnect-takeoff-alternative.html
+- ProEst alternative: https://www.readmyblueprint.com/proest-alternative.html
+- Square Takeoff alternative: https://www.readmyblueprint.com/square-takeoff-alternative.html
+- Procore Estimating alternative: https://www.readmyblueprint.com/procore-estimating-alternative.html
+- Residential framing takeoff software: https://www.readmyblueprint.com/residential-framing-takeoff-software.html
+- Takeoff Monkey alternative: https://www.readmyblueprint.com/takeoff-monkey-alternative.html
+- Takeoff vs estimating, the difference: https://www.readmyblueprint.com/takeoff-vs-estimating.html
+- Takeoff MCP server for Claude: https://www.readmyblueprint.com/takeoff-mcp-server.html
+- AI takeoff case study (our own 21-page test): https://www.readmyblueprint.com/ai-takeoff-case-study.html
 - Metal stud count per linear foot, reference table from real takeoffs: https://www.readmyblueprint.com/studs-per-linear-foot-reference.html
