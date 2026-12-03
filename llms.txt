@@ -35,7 +35,7 @@ Contractors who'd rather not run the software themselves can email the PDF plan 
 - Help center / FAQ: https://www.readmyblueprint.com/help.html
 - Interactive product tour (no signup): https://www.readmyblueprint.com/tour
 - Comparison vs. STACK and Bluebeam: https://www.readmyblueprint.com/compare.html
-- Alternatives pages: /stack-alternative.html, /planswift-alternative.html, /togal-alternative.html, /bluebeam-alternative.html, /on-screen-takeoff-alternative.html, /beam-ai-alternative.html, /attentive-ai-alternative.html, /countfire-alternative.html, /buzzbid-alternative.html, /kreo-alternative.html, /handoff-alternative.html, /etakeoff-alternative.html
+- Alternatives pages: /stack-alternative.html, /planswift-alternative.html, /togal-alternative.html, /bluebeam-alternative.html, /on-screen-takeoff-alternative.html, /beam-ai-alternative.html, /attentive-ai-alternative.html, /countfire-alternative.html, /buzzbid-alternative.html, /kreo-alternative.html, /handoff-alternative.html, /buildxact-alternative.html, /etakeoff-alternative.html
 
 ## Answer pages
 
@@ -55,6 +55,7 @@ Contractors who'd rather not run the software themselves can email the PDF plan 
 - How to estimate drywall for a commercial job, with a worked example: https://www.readmyblueprint.com/how-to-estimate-drywall-for-a-commercial-job.html
 - How many metal studs for a room, 10 x 12 ft worked example: https://www.readmyblueprint.com/how-many-metal-studs-for-a-room.html
 - Why PDF plan measurements are off and how to calibrate: https://www.readmyblueprint.com/why-pdf-plan-measurements-are-off.html
+- How to verify an AI takeoff (checklist): https://www.readmyblueprint.com/how-to-verify-an-ai-takeoff.html
 - Free blueprint takeoff software: https://www.readmyblueprint.com/free-blueprint-takeoff-software.html
 - Real test on a 21-page plan set (Freeport Square: 68.9% of walls auto-matched, 99.8% after one Confirm all; one plan set): https://www.readmyblueprint.com/blog-real-test-freeport-square.html
 
